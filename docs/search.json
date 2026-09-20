@@ -21,6 +21,97 @@
     "text": "Approach\nI’m building toward research that takes identification seriously — natural experiments, administrative data, and causal inference rather than descriptive correlation. This year that means econometrics coursework and getting fluent in R and Python. I’ll post work here as it develops."
   },
   {
+    "objectID": "projects/mindtrace.html",
+    "href": "projects/mindtrace.html",
+    "title": "MindTrace",
+    "section": "",
+    "text": "6 of 75 teams selected to present in the final round\n\n\n5 min a day — context check-in plus one to three games\n\n\n14 days before the app compares you to anything\n\n\n0 runtime dependencies, front end or back\n\n\n\n💻 Code on GitHub 📊 Download the deck\n\n\n\n\nPeople notice changes in their own thinking long before they have any evidence for them. The word that will not come. The second read of the same paragraph. The appointment that was definitely never mentioned.\nThe three available responses are all bad. You can ignore it, which means normalising the change and carrying the worry privately. You can ask a doctor, where a one-time cognitive screen is built to catch impairment, not to explain ordinary variation. Or you can download a brain-training app, where practice makes the score climb and you end up measuring how familiar you are with the game.\nNone of them answer the only question the person is actually asking:\n\nIs this different from how I usually am?\n\n\n\n\nMindTrace asks for about five minutes a day. A short context check-in — sleep, mood, stress, energy, caffeine — then one to three brief exercises, each probing a different domain: focus and processing speed, short-term memory, and language in context.\n\nOver the hackathon weekend that became a working application rather than a prototype: accounts with salted password hashing, server-side persistence, three playable games, a dashboard with hand-drawn SVG trend charts, attendance badges, a friends system and CSV export. It runs on the Python standard library and plain HTML, CSS and JavaScript — no framework, no build step, no package installation.\nThat constraint was deliberate. The intended user is over 50 and may be on an old machine, a library computer or a tablet. Anything we could not justify, we did not ship.\n\n\n\nThe interesting part of MindTrace is not the games. It is what we refused to do with the scores.\nPractice contaminates the measurement. Everyone improves at these tasks for the first week or so simply by learning them, and that improvement is not cognition. So sessions 1–7 are discarded entirely. Sessions 8–14 form the personal range. Only from day 15 does the app compare anything to anything.\n\nMotivation contaminates it too. There is a friends feature, and it exposes streaks and attendance — never scores. The temptation to rank people by cognitive performance is obvious and we designed it out on purpose. A leaderboard would make people try harder to climb it, and that variance in effort corrupts the exact signal the app exists to detect. Badges reward turning up, for the same reason.\nContext explains, it does not adjust. Sleep and stress are displayed alongside a result so that a dip has a visible explanation. They never silently correct the number. A tool that quietly smooths away your bad days cannot tell you when the bad days have stopped being occasional.\nThe language is deliberately flat. The app says below your usual range. It never says anything that sounds like a finding, and it states plainly on screen that it is not a diagnostic tool and cannot detect any medical condition.\n\n\n\nThe market framing was bottom-up rather than the usual top-down gesture at a large number: roughly 30 million concerned US adults at $60 a year gives a $1.8B TAM, narrowing to $180M of people able and willing to pay, and an $11M three-year serviceable target.\n\nThe model is free until day 15, which is the point at which the product first has something to show you, then $59.99 a year individually or $99 for a family of three. Institutions — libraries, senior centres, senior-living communities — pay per site.\nGoing through libraries and senior-living communities first is the part I would defend hardest. Retention is the entire risk in this product. If people do not reach day 15, the app never says anything useful and they churn having learned nothing. Places where a routine and a trusted intermediary already exist are the cheapest way to get people across that threshold.\n\n\n\n\n       \n\n\n\n\nMindTrace is a wellness tracker. It has not been clinically validated, the games are not validated instruments, and nothing in it has been tested against a neuropsychological battery. The honest version of the pitch is that it helps someone arrive at a conversation with a doctor holding evidence instead of a vague worry — and that claim still needs a validation study and clinical guidance before it can be made to real users.\nThe code is published as a record of what a weekend produced, not as something fit to deploy. The server has no rate limiting, no email verification and no password reset, and it says so at the top of the file.\n\nBuilt at Buildathon 2026, hosted by Replit and The Gen Academy. Result Selected as one of six finalists from 75 teams to present. Team Sahil Mittal, Esha Gupta, Kanishka Agarwal, Jade Jaimes-Chavez Stack Python 3.11 standard library, vanilla JavaScript, inline SVG. No framework, no build step, no dependencies."
+  },
+  {
+    "objectID": "projects/mindtrace.html#the-problem",
+    "href": "projects/mindtrace.html#the-problem",
+    "title": "MindTrace",
+    "section": "",
+    "text": "People notice changes in their own thinking long before they have any evidence for them. The word that will not come. The second read of the same paragraph. The appointment that was definitely never mentioned.\nThe three available responses are all bad. You can ignore it, which means normalising the change and carrying the worry privately. You can ask a doctor, where a one-time cognitive screen is built to catch impairment, not to explain ordinary variation. Or you can download a brain-training app, where practice makes the score climb and you end up measuring how familiar you are with the game.\nNone of them answer the only question the person is actually asking:\n\nIs this different from how I usually am?"
+  },
+  {
+    "objectID": "projects/mindtrace.html#what-we-built",
+    "href": "projects/mindtrace.html#what-we-built",
+    "title": "MindTrace",
+    "section": "",
+    "text": "MindTrace asks for about five minutes a day. A short context check-in — sleep, mood, stress, energy, caffeine — then one to three brief exercises, each probing a different domain: focus and processing speed, short-term memory, and language in context.\n\nOver the hackathon weekend that became a working application rather than a prototype: accounts with salted password hashing, server-side persistence, three playable games, a dashboard with hand-drawn SVG trend charts, attendance badges, a friends system and CSV export. It runs on the Python standard library and plain HTML, CSS and JavaScript — no framework, no build step, no package installation.\nThat constraint was deliberate. The intended user is over 50 and may be on an old machine, a library computer or a tablet. Anything we could not justify, we did not ship."
+  },
+  {
+    "objectID": "projects/mindtrace.html#the-design-problem-worth-writing-about",
+    "href": "projects/mindtrace.html#the-design-problem-worth-writing-about",
+    "title": "MindTrace",
+    "section": "",
+    "text": "The interesting part of MindTrace is not the games. It is what we refused to do with the scores.\nPractice contaminates the measurement. Everyone improves at these tasks for the first week or so simply by learning them, and that improvement is not cognition. So sessions 1–7 are discarded entirely. Sessions 8–14 form the personal range. Only from day 15 does the app compare anything to anything.\n\nMotivation contaminates it too. There is a friends feature, and it exposes streaks and attendance — never scores. The temptation to rank people by cognitive performance is obvious and we designed it out on purpose. A leaderboard would make people try harder to climb it, and that variance in effort corrupts the exact signal the app exists to detect. Badges reward turning up, for the same reason.\nContext explains, it does not adjust. Sleep and stress are displayed alongside a result so that a dip has a visible explanation. They never silently correct the number. A tool that quietly smooths away your bad days cannot tell you when the bad days have stopped being occasional.\nThe language is deliberately flat. The app says below your usual range. It never says anything that sounds like a finding, and it states plainly on screen that it is not a diagnostic tool and cannot detect any medical condition."
+  },
+  {
+    "objectID": "projects/mindtrace.html#the-business-case",
+    "href": "projects/mindtrace.html#the-business-case",
+    "title": "MindTrace",
+    "section": "",
+    "text": "The market framing was bottom-up rather than the usual top-down gesture at a large number: roughly 30 million concerned US adults at $60 a year gives a $1.8B TAM, narrowing to $180M of people able and willing to pay, and an $11M three-year serviceable target.\n\nThe model is free until day 15, which is the point at which the product first has something to show you, then $59.99 a year individually or $99 for a family of three. Institutions — libraries, senior centres, senior-living communities — pay per site.\nGoing through libraries and senior-living communities first is the part I would defend hardest. Retention is the entire risk in this product. If people do not reach day 15, the app never says anything useful and they churn having learned nothing. Places where a routine and a trusted intermediary already exist are the cheapest way to get people across that threshold."
+  },
+  {
+    "objectID": "projects/mindtrace.html#what-it-is-not",
+    "href": "projects/mindtrace.html#what-it-is-not",
+    "title": "MindTrace",
+    "section": "",
+    "text": "MindTrace is a wellness tracker. It has not been clinically validated, the games are not validated instruments, and nothing in it has been tested against a neuropsychological battery. The honest version of the pitch is that it helps someone arrive at a conversation with a doctor holding evidence instead of a vague worry — and that claim still needs a validation study and clinical guidance before it can be made to real users.\nThe code is published as a record of what a weekend produced, not as something fit to deploy. The server has no rate limiting, no email verification and no password reset, and it says so at the top of the file.\n\nBuilt at Buildathon 2026, hosted by Replit and The Gen Academy. Result Selected as one of six finalists from 75 teams to present. Team Sahil Mittal, Esha Gupta, Kanishka Agarwal, Jade Jaimes-Chavez Stack Python 3.11 standard library, vanilla JavaScript, inline SVG. No framework, no build step, no dependencies."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Sahil Mittal",
+    "section": "",
+    "text": "Interested in Labor Economics, Transit and Education Policy\nI am a first-year MS in Public Policy and Management (Data Analytics) student at Carnegie Mellon University’s Heinz College, studying economics, programming, Data Science and policy analysis. Interested in labor economics, transit and education policy.\nI spent four years at Plaksha University, a new age university in India, trying to reimagine technology education in India. Two years went into building the inaugral Office of Corporate Partnerships and Careers from nothing — strategy, operations and employer relationships for 700+ students. The last year was in the Vice Chancellor’s office, on institutional strategy, finanical modeling, cross-department projects and applied governance projects with Invest Punjab.\nAlong with this I spent my time as Teaching Fellow for various courses at Plaksha teaching both undergraduate and Graduate students. I have background in Electrical and Electronics Engineering, with a minor in Physics. After engineering, I did Young India Fellowship at Ashoka University, spending a year studying various courses across History, Philosophy, Economics, Public Policy and Liberal Arts.\n\n   GitHub\n   LinkedIn\n   Email\n   CV"
+  },
+  {
+    "objectID": "index.html#highlights",
+    "href": "index.html#highlights",
+    "title": "Sahil Mittal",
+    "section": "Highlights",
+    "text": "Highlights\n\n\nFellowship\n\nBRIDGE Program\nInaugural cohort of Heinz College’s dialogue and governance program, run with Pitt’s School of Public and International Affairs. Eight months of civil discourse, mediation and conflict management.\n\n\n\nProject\n\nMBTA equity corridors\nRanked every MBTA bus route by transit dependence weighted by ridership, then built the cost-benefit case for a $6.5M bus-priority package. Second place at the MIT Policy Hackathon.\nSee the project →\n\n\n\nProject\n\nMindTrace\nA daily cognitive check-in that compares people against their own baseline rather than a population average. Top 6 of 75 teams at Buildathon 2026.\nSee the project →"
+  },
+  {
+    "objectID": "index.html#where-ive-been",
+    "href": "index.html#where-ive-been",
+    "title": "Sahil Mittal",
+    "section": "Where I’ve been",
+    "text": "Where I’ve been\n\n\n  \n    \n    Heinz College\n    MSPPM, Data Analytics\n    2026–28\n  \n\n  \n    \n    Plaksha University\n    Strategy, Vice Chancellor's office · Corporate Partnerships & Careers\n    2022–26\n  \n\n  \n    \n    Ashoka University\n    Young India Fellowship, Liberal Studies\n    2021–22\n  \n\n  \n    \n    NIT Tiruchirappalli\n    BTech, Electrical & Electronics EngineeringMinor in Physics\n    2017–21"
+  },
+  {
+    "objectID": "index.html#learning-to-disagree-well",
+    "href": "index.html#learning-to-disagree-well",
+    "title": "Sahil Mittal",
+    "section": "Learning to disagree well",
+    "text": "Learning to disagree well\n\n\n Inaugural BRIDGE cohort at the kickoff session, University of Pittsburgh, September 2026.\n\n\nI am a participant in the BRIDGE Program, an eight-month co-curricular fellowship at Carnegie Mellon’s Heinz College, built on the college’s Deliberative Discourse Initiative and its partnership with the University of Pittsburgh School of Public and International Affairs. The program combines workshops, experiential learning, and collaborative projects to build practical capacity in civil discourse, dialogue facilitation, mediation, conflict management, and civic leadership. For me, it is a natural complement to my policy coursework: the analytical side of the degree tells you what a policy does, while BRIDGE is about the harder work of getting people with real disagreements into a room and keeping the conversation productive. That skill set feels increasingly central to whether evidence-based policy actually gets adopted."
+  },
+  {
+    "objectID": "index.html#teaching",
+    "href": "index.html#teaching",
+    "title": "Sahil Mittal",
+    "section": "Teaching",
+    "text": "Teaching\n\nMy interest in education policy started in the classroom. Teaching showed me how much education shapes social mobility and how much of that potential is limited by conditions no individual controls. I moved toward policy to work on those conditions directly.\n\n\n\n  \n    \n      Social Ventures & Technology Disruptions\n      Plaksha · 2023\n    \n    Prof. Seema Bansal · Punjab Development Commission\n    Teaching assistant for an undergraduate cohort of 60. Supported discussions on technology and social impact, mentored student teams through project development, and gave feedback on assignments and presentations.\n  \n\n  \n    \n      Entrepreneurial Challenge Lab\n      Plaksha · 2023\n    \n    Prof. Mark Searle · UC Berkeley\n    Teaching assistant across two postgraduate and one undergraduate cohort, running lectures and team presentations. Thirty teams pitched startups on the final day.\n  \n\n  \n    \n      Design Thinking & Systems Thinking\n      Plaksha · 2023\n    \n    Prof. Panchal & Prof. Kenley · Purdue University\n    Instructional support for a cohort of 50, delivering tutorials and exercises on structured problem-solving.\n  \n\n  \n    \n      Mathematics & English, middle school\n      The Levelfield School, West Bengal · 2022\n    \n    Senior teacher\n    A hundred students on the Cambridge board. Socratic questioning, structured reasoning tasks, manipulative-based concept building and continuous skills assessment — the year that turned an interest in education into a research question."
+  },
+  {
+    "objectID": "index.html#outreach-and-community",
+    "href": "index.html#outreach-and-community",
+    "title": "Sahil Mittal",
+    "section": "Outreach and community",
+    "text": "Outreach and community\n\n\nZeroing In: The Science Podcast Chief editor for three seasons of conversations with Indian scientists, including B. N. Suresh, former director of the Vikram Sarabhai Space Centre, and Rajesh Gopakumar, director of ICTS-TIFR. Ran sessions connecting researchers with 500+ school students.\n\n\nNakshatra, NIT Trichy Led the astronomy society’s thirty-person team, including the construction of a student-built radio telescope and an annual festival that drew 400+ participants.\n\n\nGirls and Women in STEM, Plaksha Core team; convener of the Internal Complaints Committee and lead for the PRISM LGBTQ+ inclusion initiative."
+  },
+  {
+    "objectID": "index.html#off-the-clock",
+    "href": "index.html#off-the-clock",
+    "title": "Sahil Mittal",
+    "section": "Off the clock",
+    "text": "Off the clock\n\nI read a lot and love talking about it with everyone.\nCurrently reading: the Hunger Games series."
+  },
+  {
     "objectID": "projects/mbta-equity-corridors.html#the-problem",
     "href": "projects/mbta-equity-corridors.html#the-problem",
     "title": "Fixing Boston’s Busiest Equity Corridors",
@@ -63,55 +154,6 @@
     "text": "A note on what came after\nThe original analysis notebooks were lost after the event. What survived was the memo, the deck, and a working document with the intermediate tables and part of the original GeoPandas code.\nRather than let the work disappear, I rebuilt it as a documented, tested Python package. The cost-benefit model is verified — it reproduces every published figure, and 42 tests pin it there so a refactor can’t quietly change the answer. The spatial pipeline is reconstructed but not re-executed, and the repository says so plainly.\nIt also documents three things that don’t reconcile, including a composite index whose published formula doesn’t reproduce its published value. That index is implemented as published, and the repository reports what it yields rather than back-fitting to the reported number.\n\nTeam · Anushri Gade, Rahul Tejannavar, Sahil Mittal Event · MIT Policy Hackathon 2025, Transportation track — second place Data · MBTA ridership and performance feeds, GTFS, US Census TIGER/Line and ACS, LEHD LODES, National Transit Database Tools · Python, pandas, GeoPandas, matplotlib, pytest"
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Sahil Mittal",
-    "section": "",
-    "text": "Interested in Labor Economics, Transit and Education Policy\nI am a first-year MS in Public Policy and Management (Data Analytics) student at Carnegie Mellon University’s Heinz College, studying economics, programming, Data Science and policy analysis. Interested in labor economics, transit and education policy.\nI spent four years at Plaksha University, a new age university in India, trying to reimagine technology education in India. Two years went into building the inaugral Office of Corporate Partnerships and Careers from nothing — strategy, operations and employer relationships for 700+ students. The last year was in the Vice Chancellor’s office, on institutional strategy, finanical modeling, cross-department projects and applied governance projects with Invest Punjab.\nAlong with this I spent my time as Teaching Fellow for various courses at Plaksha teaching both undergraduate and Graduate students. I have background in Electrical and Electronics Engineering, with a minor in Physics. After engineering, I did Young India Fellowship at Ashoka University, spending a year studying various courses across History, Philosophy, Economics, Public Policy and Liberal Arts.\n\n   GitHub\n   LinkedIn\n   Email\n   CV"
-  },
-  {
-    "objectID": "index.html#right-now",
-    "href": "index.html#right-now",
-    "title": "Sahil Mittal",
-    "section": "Right now",
-    "text": "Right now\n\n\nFellowship\n\nBRIDGE Program\nInaugural cohort of Heinz College’s dialogue and governance program, run with Pitt’s School of Public and International Affairs. Eight months of civil discourse, mediation and conflict management.\n\n\n\nProject\n\nMBTA equity corridors\nRanked every MBTA bus route by transit dependence weighted by ridership, then built the cost-benefit case for a $6.5M bus-priority package. Second place at the MIT Policy Hackathon.\nSee the project →\n\n\n\nIn progress\n\nReading data analysis\nSeveral years of my own Goodreads library, tested against a hunch: that fiction absorbs the shock of major life transitions while nonfiction holds steady.\nRepository →"
-  },
-  {
-    "objectID": "index.html#where-ive-been",
-    "href": "index.html#where-ive-been",
-    "title": "Sahil Mittal",
-    "section": "Where I’ve been",
-    "text": "Where I’ve been\n\n\n  \n    \n    Heinz College\n    MSPPM, Data Analytics\n    2026–28\n  \n\n  \n    \n    Plaksha University\n    Strategy, Vice Chancellor's office · Corporate Partnerships & Careers\n    2022–26\n  \n\n  \n    \n    Ashoka University\n    Young India Fellowship, Liberal Studies\n    2021–22\n  \n\n  \n    \n    NIT Tiruchirappalli\n    BTech, Electrical & Electronics EngineeringMinor in Physics\n    2017–21"
-  },
-  {
-    "objectID": "index.html#learning-to-disagree-well",
-    "href": "index.html#learning-to-disagree-well",
-    "title": "Sahil Mittal",
-    "section": "Learning to disagree well",
-    "text": "Learning to disagree well\n\n\n Inaugural BRIDGE cohort at the kickoff session, University of Pittsburgh, September 2026.\n\n\nI am a participant in the BRIDGE Program, an eight-month co-curricular fellowship at Carnegie Mellon’s Heinz College, built on the college’s Deliberative Discourse Initiative and its partnership with the University of Pittsburgh School of Public and International Affairs. The program combines workshops, experiential learning, and collaborative projects to build practical capacity in civil discourse, dialogue facilitation, mediation, conflict management, and civic leadership. For me, it is a natural complement to my policy coursework: the analytical side of the degree tells you what a policy does, while BRIDGE is about the harder work of getting people with real disagreements into a room and keeping the conversation productive. That skill set feels increasingly central to whether evidence-based policy actually gets adopted."
-  },
-  {
-    "objectID": "index.html#teaching",
-    "href": "index.html#teaching",
-    "title": "Sahil Mittal",
-    "section": "Teaching",
-    "text": "Teaching\n\nMy interest in education policy started in the classroom. Teaching showed me how much education shapes social mobility and how much of that potential is limited by conditions no individual controls. I moved toward policy to work on those conditions directly.\n\n\n\n  \n    \n      Social Ventures & Technology Disruptions\n      Plaksha · 2023\n    \n    Prof. Seema Bansal · Punjab Development Commission\n    Teaching assistant for an undergraduate cohort of 60. Supported discussions on technology and social impact, mentored student teams through project development, and gave feedback on assignments and presentations.\n  \n\n  \n    \n      Entrepreneurial Challenge Lab\n      Plaksha · 2023\n    \n    Prof. Mark Searle · UC Berkeley\n    Teaching assistant across two postgraduate and one undergraduate cohort, running lectures and team presentations. Thirty teams pitched startups on the final day.\n  \n\n  \n    \n      Design Thinking & Systems Thinking\n      Plaksha · 2023\n    \n    Prof. Panchal & Prof. Kenley · Purdue University\n    Instructional support for a cohort of 50, delivering tutorials and exercises on structured problem-solving.\n  \n\n  \n    \n      Mathematics & English, middle school\n      The Levelfield School, West Bengal · 2022\n    \n    Senior teacher\n    A hundred students on the Cambridge board. Socratic questioning, structured reasoning tasks, manipulative-based concept building and continuous skills assessment — the year that turned an interest in education into a research question."
-  },
-  {
-    "objectID": "index.html#outreach-and-community",
-    "href": "index.html#outreach-and-community",
-    "title": "Sahil Mittal",
-    "section": "Outreach and community",
-    "text": "Outreach and community\n\n\nZeroing In: The Science Podcast Chief editor for three seasons of conversations with Indian scientists, including B. N. Suresh, former director of the Vikram Sarabhai Space Centre, and Rajesh Gopakumar, director of ICTS-TIFR. Ran sessions connecting researchers with 500+ school students.\n\n\nNakshatra, NIT Trichy Led the astronomy society’s thirty-person team, including the construction of a student-built radio telescope and an annual festival that drew 400+ participants.\n\n\nGirls and Women in STEM, Plaksha Core team; convener of the Internal Complaints Committee and lead for the PRISM LGBTQ+ inclusion initiative."
-  },
-  {
-    "objectID": "index.html#off-the-clock",
-    "href": "index.html#off-the-clock",
-    "title": "Sahil Mittal",
-    "section": "Off the clock",
-    "text": "Off the clock\n\nI read a lot and love talking about it with everyone.\nCurrently reading: the Hunger Games series."
-  },
-  {
     "objectID": "projects.html",
     "href": "projects.html",
     "title": "Projects",
@@ -124,6 +166,13 @@
     "title": "Projects",
     "section": "",
     "text": "2nd place, MIT Policy Hackathon 2025\n\nEvery MBTA bus route, ranked by transit dependence weighted by ridership. The three highest-need corridors turned out to be among the slowest in the network. We modelled a $6.5M bus-priority package returning 1.23 million rider-hours a year, paying back in under two years — then rebuilt the whole analysis as a tested Python package after the original notebooks were lost.\nRead the full project →\nRepository · Policy memo · Deck"
+  },
+  {
+    "objectID": "projects.html#mindtrace",
+    "href": "projects.html#mindtrace",
+    "title": "Projects",
+    "section": "MindTrace",
+    "text": "MindTrace\nTop 6 of 75 teams, Buildathon 2026\n\nA five-minute daily cognitive check-in for adults over 50 that compares each person against their own established pattern rather than a population average. Built over a weekend as a working application — accounts, three games, trend dashboard, CSV export — on the Python standard library and vanilla JavaScript, with no framework and no build step. The interesting part was what we refused to do with the scores: no leaderboard, no practice-inflated baseline, no silently adjusting a bad day away.\nRead the full project →\nRepository · Deck"
   },
   {
     "objectID": "projects.html#reading-data-analysis",

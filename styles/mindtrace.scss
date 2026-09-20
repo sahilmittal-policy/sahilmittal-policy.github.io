@@ -1,0 +1,80 @@
+/*-- scss:defaults --*/
+
+// Pulled from the MindTrace app and deck so the project page, the slides and
+// the product read as one piece of work.
+$mt-cream: #faf3e8;
+$mt-ink: #2e2419;
+$mt-green: #4a6741;
+$mt-clay: #b9705a;
+
+/*-- scss:rules --*/
+
+/* Everything here is scoped to .mindtrace so it repaints the shared project
+   classes for this one page without touching the MBTA page, which keeps the
+   navy and amber defined in project.scss. */
+
+.mindtrace {
+
+  /* ---------- Stat row ---------- */
+
+  .stat-row .stat {
+    background: linear-gradient(160deg, $mt-green 0%, darken($mt-green, 8%) 100%);
+  }
+
+  .stat-row .stat-value {
+    color: $mt-cream;
+  }
+
+  .stat-row .stat-label {
+    color: rgba(250, 243, 232, 0.8);
+  }
+
+  /* ---------- Buttons ---------- */
+
+  .btn-project {
+    color: $mt-green !important;
+    border-color: rgba(74, 103, 65, 0.32);
+
+    &:hover {
+      background: $mt-green;
+      color: $mt-cream !important;
+      border-color: $mt-green;
+    }
+  }
+
+  /* ---------- Figures and gallery ---------- */
+
+  figure img.rounded,
+  img.rounded,
+  .slide-gallery img {
+    border-color: #e5ddd0;
+  }
+
+  /* ---------- Footer meta block ---------- */
+
+  .project-meta {
+    background: $mt-cream;
+    border-left-color: $mt-clay;
+    color: #5a5145;
+
+    strong {
+      color: $mt-ink;
+    }
+  }
+
+  /* ---------- Pull quote ---------- */
+
+  .pull-quote {
+    margin: 2rem 0;
+    padding: 1.1rem 0 1.1rem 1.5rem;
+    border-left: 3px solid $mt-green;
+    font-size: 1.12rem;
+    line-height: 1.6;
+    color: $mt-ink;
+
+    em {
+      color: #6b6254;
+      font-size: 0.95rem;
+    }
+  }
+}

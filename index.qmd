@@ -40,7 +40,7 @@ Along with this I spent my time as Teaching Fellow for various courses at Plaksh
 
 :::
 
-## Right now {.section-heading}
+## Highlights {.section-heading}
 
 ::: {.now-grid}
 
@@ -67,16 +67,15 @@ MIT Policy Hackathon.
 :::
 
 ::: {.now-card}
-[In progress]{.now-tag}
+[Project]{.now-tag}
 
-#### Reading data analysis
+#### MindTrace
 
-Several years of my own Goodreads library, tested against a hunch: that fiction
-absorbs the shock of major life transitions while nonfiction holds steady.
+A daily cognitive check-in that compares people against their own baseline
+rather than a population average. Top 6 of 75 teams at Buildathon 2026.
 
-[Repository →](https://github.com/sahilmittal-policy/goodreads-reading-analysis)
+[See the project →](/projects/mindtrace.html)
 :::
-
 :::
 
 ## Where I've been {.section-heading}

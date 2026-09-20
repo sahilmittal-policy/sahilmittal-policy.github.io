@@ -22,6 +22,27 @@ tested Python package after the original notebooks were lost.
 
 ---
 
+## MindTrace
+
+*Top 6 of 75 teams, Buildathon 2026*
+
+[![](/images/mindtrace/social-card.png){fig-alt="MindTrace: a daily cognitive check-in"}](/projects/mindtrace.html)
+
+A five-minute daily cognitive check-in for adults over 50 that compares each
+person against their own established pattern rather than a population average.
+Built over a weekend as a working application — accounts, three games, trend
+dashboard, CSV export — on the Python standard library and vanilla JavaScript,
+with no framework and no build step. The interesting part was what we refused
+to do with the scores: no leaderboard, no practice-inflated baseline, no
+silently adjusting a bad day away.
+
+[Read the full project →](/projects/mindtrace.html)
+
+[Repository](https://github.com/sahilmittal-policy/mindtrace-buildathon) ·
+[Deck](/files/MindTrace-Buildathon-2026.pdf)
+
+---
+
 ## Reading data analysis
 
 *In progress*

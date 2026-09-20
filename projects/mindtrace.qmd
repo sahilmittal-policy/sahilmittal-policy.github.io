@@ -1,0 +1,171 @@
+---
+title: "MindTrace"
+subtitle: "A daily cognitive check-in that compares you to you — not to a population average"
+description: "Top 6 of 75 teams at Buildathon 2026. A five-minute daily check-in for adults over 50 that builds a personal baseline before it says anything at all."
+image: /images/mindtrace/social-card.png
+date: 2026-09-19
+categories: [health tech, product design, Python, hackathon]
+toc: true
+toc-depth: 2
+lightbox: true
+format:
+  html:
+    page-layout: full
+---
+
+::: {.mindtrace}
+
+::: {.project-hero}
+![](/images/mindtrace/app/landing.jpg){.hero-slide fig-alt="MindTrace landing page: Your mind has a rhythm. MindTrace helps you notice it."}
+:::
+
+::: {.stat-row}
+::: {.stat}
+[6 of 75]{.stat-value}
+[teams selected to present in the final round]{.stat-label}
+:::
+::: {.stat}
+[5 min]{.stat-value}
+[a day — context check-in plus one to three games]{.stat-label}
+:::
+::: {.stat}
+[14 days]{.stat-value}
+[before the app compares you to anything]{.stat-label}
+:::
+::: {.stat}
+[0]{.stat-value}
+[runtime dependencies, front end or back]{.stat-label}
+:::
+:::
+
+::: {.project-links}
+[💻 Code on GitHub](https://github.com/sahilmittal-policy/mindtrace-buildathon){.btn-project target="_blank"}
+[📊 Download the deck](/files/MindTrace-Buildathon-2026.pdf){.btn-project target="_blank"}
+:::
+
+---
+
+## The problem
+
+People notice changes in their own thinking long before they have any evidence
+for them. The word that will not come. The second read of the same paragraph.
+The appointment that was definitely never mentioned.
+
+The three available responses are all bad. You can ignore it, which means
+normalising the change and carrying the worry privately. You can ask a doctor,
+where a one-time cognitive screen is built to catch impairment, not to explain
+ordinary variation. Or you can download a brain-training app, where practice
+makes the score climb and you end up measuring how familiar you are with the
+game.
+
+None of them answer the only question the person is actually asking:
+
+::: {.pull-quote}
+Is this different from how I usually am?
+:::
+
+## What we built
+
+MindTrace asks for about five minutes a day. A short context check-in — sleep,
+mood, stress, energy, caffeine — then one to three brief exercises, each
+probing a different domain: focus and processing speed, short-term memory, and
+language in context.
+
+![](/images/mindtrace/slides/slide-03.png){.rounded fig-alt="The solution: check in, play, understand"}
+
+Over the hackathon weekend that became a working application rather than a
+prototype: accounts with salted password hashing, server-side persistence,
+three playable games, a dashboard with hand-drawn SVG trend charts, attendance
+badges, a friends system and CSV export. It runs on the Python standard library
+and plain HTML, CSS and JavaScript — no framework, no build step, no package
+installation.
+
+That constraint was deliberate. The intended user is over 50 and may be on an
+old machine, a library computer or a tablet. Anything we could not justify, we
+did not ship.
+
+## The design problem worth writing about
+
+The interesting part of MindTrace is not the games. It is what we refused to
+do with the scores.
+
+**Practice contaminates the measurement.** Everyone improves at these tasks for
+the first week or so simply by learning them, and that improvement is not
+cognition. So sessions 1–7 are discarded entirely. Sessions 8–14 form the
+personal range. Only from day 15 does the app compare anything to anything.
+
+![](/images/mindtrace/slides/slide-05.png){.rounded fig-alt="Baseline building across days 1-14, active tracking from day 15"}
+
+**Motivation contaminates it too.** There is a friends feature, and it exposes
+streaks and attendance — never scores. The temptation to rank people by
+cognitive performance is obvious and we designed it out on purpose. A
+leaderboard would make people try harder to climb it, and that variance in
+effort corrupts the exact signal the app exists to detect. Badges reward
+turning up, for the same reason.
+
+**Context explains, it does not adjust.** Sleep and stress are displayed
+alongside a result so that a dip has a visible explanation. They never silently
+correct the number. A tool that quietly smooths away your bad days cannot tell
+you when the bad days have stopped being occasional.
+
+**The language is deliberately flat.** The app says *below your usual range*.
+It never says anything that sounds like a finding, and it states plainly on
+screen that it is not a diagnostic tool and cannot detect any medical
+condition.
+
+## The business case
+
+The market framing was bottom-up rather than the usual top-down gesture at a
+large number: roughly 30 million concerned US adults at $60 a year gives a
+$1.8B TAM, narrowing to $180M of people able and willing to pay, and an $11M
+three-year serviceable target.
+
+![](/images/mindtrace/slides/slide-07.png){.rounded fig-alt="Free, Plus, Family and Institution pricing tiers"}
+
+The model is free until day 15, which is the point at which the product first
+has something to show you, then $59.99 a year individually or $99 for a family
+of three. Institutions — libraries, senior centres, senior-living communities —
+pay per site.
+
+Going through libraries and senior-living communities first is the part I would
+defend hardest. Retention is the entire risk in this product. If people do not
+reach day 15, the app never says anything useful and they churn having learned
+nothing. Places where a routine and a trusted intermediary already exist are
+the cheapest way to get people across that threshold.
+
+## The deck
+
+::: {.slide-gallery}
+![](/images/mindtrace/slides/slide-02.png){group="deck" fig-alt="The problem"}
+![](/images/mindtrace/slides/slide-03.png){group="deck" fig-alt="The solution"}
+![](/images/mindtrace/slides/slide-04.png){group="deck" fig-alt="The three games"}
+![](/images/mindtrace/slides/slide-05.png){group="deck" fig-alt="Why it works"}
+![](/images/mindtrace/slides/slide-06.png){group="deck" fig-alt="Market sizing"}
+![](/images/mindtrace/slides/slide-07.png){group="deck" fig-alt="Business model"}
+![](/images/mindtrace/slides/slide-08.png){group="deck" fig-alt="Go to market and roadmap"}
+![](/images/mindtrace/slides/slide-09.png){group="deck" fig-alt="The ask"}
+:::
+
+## What it is not
+
+MindTrace is a wellness tracker. It has not been clinically validated, the
+games are not validated instruments, and nothing in it has been tested against
+a neuropsychological battery. The honest version of the pitch is that it helps
+someone arrive at a conversation with a doctor holding evidence instead of a
+vague worry — and that claim still needs a validation study and clinical
+guidance before it can be made to real users.
+
+The code is published as a record of what a weekend produced, not as something
+fit to deploy. The server has no rate limiting, no email verification and no
+password reset, and it says so at the top of the file.
+
+::: {.project-meta}
+**Built at** Buildathon 2026, hosted by Replit and The Gen Academy.
+**Result** Selected as one of six finalists from 75 teams to present.
+**Team** Sahil Mittal, Esha Gupta, Kanishka Agarwal, Jade Jaimes-Chavez
+**Stack** Python 3.11 standard library, vanilla JavaScript, inline SVG. No
+framework, no build step, no dependencies.
+
+:::
+
+:::
