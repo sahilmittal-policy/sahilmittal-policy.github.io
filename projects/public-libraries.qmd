@@ -1,0 +1,134 @@
+---
+title: "U.S. Public Libraries After COVID-19"
+subtitle: "Six years of national survey data on how Americans use their libraries, and who pays for them"
+description: "In-person visits are still 28% below pre-pandemic levels, digital borrowing has doubled, and a library's funding depends far more on its state than on whether it is urban or rural."
+image: /images/libraries/fig01_use_trend.png
+date: 2026-12-06
+categories: [libraries, local public finance, Python, data visualization]
+toc: true
+toc-depth: 2
+lightbox: true
+format:
+  html:
+    page-layout: full
+---
+
+::: {.stat-row}
+::: {.stat}
+[−28%]{.stat-value}
+[in-person visits per person, FY2019 to FY2024]{.stat-label}
+:::
+::: {.stat}
+[2×]{.stat-value}
+[electronic share of borrowing, 10% to 22%]{.stat-label}
+:::
+::: {.stat}
+[82%]{.stat-value}
+[of libraries still below their pre-pandemic visits]{.stat-label}
+:::
+::: {.stat}
+[9,000+]{.stat-value}
+[library systems in every year of data]{.stat-label}
+:::
+:::
+
+::: {.project-links}
+[💻 Notebook on GitHub](https://github.com/sahilmittal-policy/public-libraries-after-covid){.btn-project target="_blank"}
+:::
+
+---
+
+## The question
+
+Public libraries are one of the last free, open communal spaces in American
+life: books, internet access, computers, children's programs and a quiet place
+to study. Most of their money comes from local government, which makes library
+funding one of the most direct local policy choices a community makes.
+
+COVID-19 closed their doors and changed how people used them. I wanted to know
+what happened next. Did people come back in person? Did digital borrowing stick?
+And did funding keep up, or does it depend on where a library happens to be?
+
+## Data and approach
+
+I combined six years of the **Institute of Museum and Library Services' Public
+Libraries Survey** (FY2019–FY2024), a census of every U.S. public library
+system. Each year has about 9,200 systems with their funding, staff,
+collections and use.
+
+To make the comparisons fair, I:
+
+- replaced IMLS's negative codes for missing, closed and suppressed values
+- kept the 50 states and DC, and only libraries meeting the federal definition
+- converted all dollars to **2024 dollars** using the CPI-U
+- compared libraries **per person served**, so a rural branch and a big-city system sit on the same scale
+- dropped the top 1% of per-person values, mostly tiny libraries where a small population inflates every ratio
+
+That left **52,725 library-years**. I tested four hypotheses with paired
+t-tests, ANOVA with Tukey comparisons, and a regression of visits on funding,
+staffing and locale.
+
+## Libraries are being used differently, not less
+
+![](/images/libraries/fig01_use_trend.png){.rounded fig-alt="Line chart of median visits, physical and electronic borrowing per person, FY2019 to FY2024"}
+
+The typical library went from **4.1 visits per person in FY2019 to 2.9 in
+FY2024**. Comparing each library with itself, **82% of libraries** still had
+fewer visits in FY2024 than before the pandemic (paired t-test, p < 0.001).
+Physical borrowing has levelled off. Electronic borrowing grew every single
+year.
+
+![](/images/libraries/fig02_electronic_share.png){.rounded fig-alt="Stacked bar chart of physical and electronic share of borrowing by year"}
+
+The electronic share of borrowing **more than doubled**, and it rose at **87% of
+libraries**. It jumped during the closures and kept rising after the doors
+reopened. Digital borrowing has become a habit, not a stopgap.
+
+## Funding depends on place, but not the way I expected
+
+I expected rural libraries to be the worst funded. They aren't.
+
+![](/images/libraries/fig03_funding_by_locale.png){.rounded fig-alt="Box plot of funding per person by locale: City $48, Suburb $55, Town $43, Rural $47"}
+
+**Suburban libraries are funded best and town libraries worst.** Rural and city
+libraries are statistically indistinguishable (Tukey, p = 0.93). The bigger
+divide is between states. Libraries in Ohio, Colorado and Alaska are among the
+best funded. Libraries in Tennessee, Mississippi and West Virginia are among the
+worst, and **Pennsylvania sits near the bottom**.
+
+## Better-funded libraries are used more
+
+![](/images/libraries/fig04_funding_vs_visits.png){.rounded fig-alt="Log-log scatter plot of funding per person against visits per person with a trend line"}
+
+Funding and visits are strongly related (Spearman ρ = 0.64). A library with
+twice the funding of another typically sees about **58% more visits**. The link
+holds after controlling for staffing and locale: each extra $10 per person goes
+with about 0.2 more visits per person a year. Staffing matters on its own as
+well. This is an association, not proof of cause. Busier libraries may also win
+bigger budgets.
+
+## What this means for policy
+
+1. **Invest in what only a building can offer.** With visits still down,
+   programs, study space and community events are the case for the physical
+   library.
+2. **Treat digital collections as core.** E-book licences often cost libraries
+   more than print. Statewide shared licensing, negotiated by state library
+   agencies, would keep small libraries from falling behind.
+3. **Close the gaps between places.** State equalization aid, a funding floor
+   per person, would lift town libraries and libraries in low-funding states.
+4. **Protect staffing.** Staff were among the strongest predictors of use. When
+   budgets tighten, they should be the last thing cut.
+
+## Limitations
+
+The data is self-reported, and about 30% of libraries did not report electronic
+borrowing in FY2024, so the borrowing comparisons use only libraries that
+reported in both years. Per-person measures use each library's legal service
+area, which may not match who actually walks in.
+
+---
+
+*Course project for 90-800 Exploratory Data Analysis and Visualization with
+Python, Carnegie Mellon University, Fall 2026. Data: IMLS Public Libraries
+Survey, FY2019–FY2024; BLS CPI-U.*

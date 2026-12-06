@@ -25,6 +25,3 @@ policy brief.
 **Forecasting Pittsburgh 311 requests** · *Team lead, Heinz AI Club*
 Forecasting request volume and resolution times from the City of Pittsburgh's
 311 data.
-
-**U.S. public libraries, 2019–2024** · *Data Visualization with Python*
-An exploratory analysis of the IMLS Public Libraries Survey.
