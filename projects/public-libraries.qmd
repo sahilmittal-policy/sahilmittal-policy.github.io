@@ -68,6 +68,13 @@ That left **52,725 library-years**. I tested four hypotheses with paired
 t-tests, ANOVA with Tukey comparisons, and a regression of visits on funding,
 staffing and locale.
 
+![](/images/libraries/fig05_visits_distribution.png){.rounded fig-alt="Histogram of visits per person in FY2024, right-skewed with median 2.9 and mean 3.6"}
+
+Per-person measures are heavily right-skewed. Most libraries see between 1.7
+and 4.6 visits per person a year, but a long tail pulls the mean above the
+median. That is why every comparison below uses the **median library** rather
+than the average.
+
 ## Libraries are being used differently, not less
 
 ![](/images/libraries/fig01_use_trend.png){.rounded fig-alt="Line chart of median visits, physical and electronic borrowing per person, FY2019 to FY2024"}
@@ -92,11 +99,25 @@ I expected rural libraries to be the worst funded. They aren't.
 
 **Suburban libraries are funded best and town libraries worst.** Rural and city
 libraries are statistically indistinguishable (Tukey, p = 0.93). The bigger
-divide is between states. Libraries in Ohio, Colorado and Alaska are among the
-best funded. Libraries in Tennessee, Mississippi and West Virginia are among the
-worst, and **Pennsylvania sits near the bottom**.
+divide is between states.
+
+![](/images/libraries/fig06_state_funding_map.png){.rounded fig-alt="Choropleth map of median library funding per person by state, FY2024"}
+
+Libraries in Ohio, Colorado and Alaska are among the best funded. Libraries in
+Tennessee, Mississippi and West Virginia are among the worst, and much of the
+South sits at the light end of the map. **Pennsylvania is near the bottom too.**
+The spread between states is far wider than the spread between cities, suburbs,
+towns and rural areas, which points to state policy and local tax structures as
+the main drivers.
 
 ## Better-funded libraries are used more
+
+![](/images/libraries/fig07_correlations.png){.rounded fig-alt="Correlation heatmap of funding, staff, visits, borrowing and electronic share, FY2024"}
+
+Funding moves closely with staffing (0.79), since most of a library budget goes
+to salaries, and both move with visits and borrowing. The electronic share of
+borrowing is almost unrelated to any of them, so the shift to digital is
+happening at well-funded and under-funded libraries alike.
 
 ![](/images/libraries/fig04_funding_vs_visits.png){.rounded fig-alt="Log-log scatter plot of funding per person against visits per person with a trend line"}
 
