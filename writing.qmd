@@ -1,0 +1,65 @@
+---
+title: "Writing"
+---
+
+Policy memos and analysis written for decision-makers.
+
+## A Local Journalist Employment Tax Credit for Pennsylvania
+
+*Policy memo to the Pennsylvania General Assembly · November 2026*
+
+Pennsylvania lost more than half its reporters and news analysts between 2001
+and 2025, and the ones who remain are concentrated in Philadelphia and
+Allegheny counties. Eight counties now have no locally based journalist at all.
+Using county-level data from the Local Journalist Index, the Census Bureau and
+BLS, I compared credit designs from Illinois, New York, New Mexico and
+California. I found that a flat credit would leave the thinly covered counties
+untouched. The memo recommends a refundable, content-neutral credit with a
+rural bonus and a bonus for reporters assigned to the fourteen least-covered
+counties, capped at $20 million a year.
+
+[Read the memo (PDF)](/files/pa-local-journalism-tax-credit-memo.pdf)
+
+---
+
+## Entity Attribution in Election Contributions: Amending 52 U.S.C. § 30122
+
+*Policy memo to the Committee on House Administration · Under review at The Heinz Journal*
+
+Shell companies formed days before a contribution can give millions to super
+PACs without revealing who owns them, and in 2024 the Federal Election
+Commission declined to treat this as a contribution made in the name of
+another. Drawing on 21 entities matched across state incorporation records and
+FEC filings, the memo proposes a rebuttable presumption: large contributions
+from new, revenue-less or asset-depleting entities count as made in the name of
+another unless the real funders are disclosed.
+
+---
+
+## AI Data Centers, Water and Energy in Medellín's Valle de Aburrá
+
+*Policy memo to the Área Metropolitana del Valle de Aburrá · Global Issues and AI, Carnegie Mellon · Fall 2026*
+
+AI data centers are arriving in Medellín's metropolitan area just as El Niño
+strains the hydropower and water supply that households depend on, and the
+hillside communas bear the brunt of shortages. The memo recommends that AMVA
+declare high-density data infrastructure a *hecho metropolitano*, with
+disclosure rules, siting and cooling criteria, a drought protocol and a
+benefit-sharing resilience fund.
+
+[Read the memo (PDF)](/files/medellin-data-centers-memo.pdf)
+
+---
+
+## Who Answers for Unprotected Speech? From the Printing Press to the For You Page
+
+*With Abi Simmons and Mary Welch · American Political Institutions, Carnegie Mellon · November 2026*
+
+Before the internet, an intermediary's control and knowledge decided whether
+it answered for defamation, threats or obscenity it carried. The paper traces
+how Section 230 and *Zeran v. America Online* severed both links for online
+platforms, and why recommendation algorithms are now reopening the question,
+with the federal circuits split over whether a curated feed is the platform's
+own speech.
+
+[Read the paper (PDF)](/files/who-answers-for-unprotected-speech.pdf)
