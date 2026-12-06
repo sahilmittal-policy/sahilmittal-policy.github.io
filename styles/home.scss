@@ -450,3 +450,91 @@ main#quarto-document-content a:not(.hero-links a):not(.btn-project) {
   text-decoration-thickness: 1px;
   text-underline-offset: 2px;
 }
+
+/* ---------- "All projects" links under Selected work ---------- */
+
+.more-link {
+  display: inline-block;
+  margin: 1.1rem 1.4rem 0 0;
+  font-size: 0.9rem;
+  font-weight: 500 !important;
+  color: $accent;
+  text-decoration: none !important;
+
+  &:hover {
+    text-decoration: underline !important;
+  }
+}
+
+/* ---------- Right now: one line per item ---------- */
+
+.now-updated {
+  font-size: 0.75rem;
+  color: lighten($muted, 10%);
+  letter-spacing: 0.03em;
+  margin: -0.9rem 0 0.6rem;
+  text-align: right;
+}
+
+.now-list {
+  border-top: 1px solid $rule;
+}
+
+.now-row {
+  display: grid;
+  grid-template-columns: 130px 1fr;
+  gap: 1.2rem;
+  padding: 0.95rem 0;
+  border-bottom: 1px solid $rule;
+}
+
+.now-row:last-child {
+  border-bottom: 0;
+}
+
+.now-verb {
+  font-size: 0.68rem;
+  font-weight: 600 !important;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: $accent;
+  padding-top: 0.2rem;
+}
+
+.now-what {
+  font-size: 0.97rem;
+  font-weight: 600 !important;
+  color: $ink;
+  line-height: 1.4;
+
+  a {
+    color: $ink;
+    font-weight: 600 !important;
+    text-decoration: underline;
+    text-decoration-color: $rule;
+
+    &:hover {
+      color: $accent;
+      text-decoration-color: $accent;
+    }
+  }
+}
+
+.now-where {
+  font-weight: 400 !important;
+  color: $muted;
+}
+
+.now-detail {
+  font-size: 0.88rem;
+  line-height: 1.6;
+  color: $body;
+  margin-top: 0.2rem;
+}
+
+@media (max-width: 600px) {
+  .now-row {
+    grid-template-columns: 1fr;
+    gap: 0.25rem;
+  }
+}
