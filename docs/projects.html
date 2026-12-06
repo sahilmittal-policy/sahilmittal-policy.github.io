@@ -36,6 +36,8 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
+<script src="site_libs/quarto-listing/list.min.js"></script>
+<script src="site_libs/quarto-listing/quarto-listing.js"></script>
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
@@ -74,7 +76,59 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
+<script>
 
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-project-cards .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-image','listing-title','listing-description','listing-categories',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      
+      searchColumns: ["listing-title","listing-author","listing-date","listing-image","listing-description"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-project-cards'] = new List('listing-project-cards', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+  </script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 <link rel="stylesheet" href="styles.css">
 </head>
@@ -150,31 +204,72 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<section id="fixing-bostons-busiest-equity-corridors" class="level2">
-<h2 class="anchored" data-anchor-id="fixing-bostons-busiest-equity-corridors">Fixing Boston’s busiest equity corridors</h2>
-<p><em>2nd place, MIT Policy Hackathon 2025</em></p>
-<p><a href="./projects/mbta-equity-corridors.html"><img src="./images/mbta/social-card.png" class="img-fluid" alt="Fixing Boston's Busiest Equity Corridors"></a></p>
-<p>Every MBTA bus route, ranked by transit dependence weighted by ridership. The three highest-need corridors turned out to be among the slowest in the network. We modelled a $6.5M bus-priority package returning 1.23 million rider-hours a year, paying back in under two years — then rebuilt the whole analysis as a tested Python package after the original notebooks were lost.</p>
-<p><a href="./projects/mbta-equity-corridors.html">Read the full project →</a></p>
-<p><a href="https://github.com/sahilmittal-policy/mbta-equity-corridors">Repository</a> · <a href="https://github.com/sahilmittal-policy/mbta-equity-corridors/blob/main/docs/policy-memo.md">Policy memo</a> · <a href="./files/TartanSparks-MIT-Policy-Hackathon-2025.pdf">Deck</a></p>
-<hr>
-</section>
-<section id="mindtrace" class="level2">
-<h2 class="anchored" data-anchor-id="mindtrace">MindTrace</h2>
-<p><em>Top 6 of 75 teams, Buildathon 2026</em></p>
-<p><a href="./projects/mindtrace.html"><img src="./images/mindtrace/social-card.png" class="img-fluid" alt="MindTrace: a daily cognitive check-in"></a></p>
-<p>A five-minute daily cognitive check-in for adults over 50 that compares each person against their own established pattern rather than a population average. Built over a weekend as a working application — accounts, three games, trend dashboard, CSV export — on the Python standard library and vanilla JavaScript, with no framework and no build step. The interesting part was what we refused to do with the scores: no leaderboard, no practice-inflated baseline, no silently adjusting a bad day away.</p>
-<p><a href="./projects/mindtrace.html">Read the full project →</a></p>
-<p><a href="https://github.com/sahilmittal-policy/mindtrace-buildathon">Repository</a> · <a href="./files/MindTrace-Buildathon-2026.pdf">Deck</a></p>
-<hr>
-</section>
-<section id="reading-data-analysis" class="level2">
-<h2 class="anchored" data-anchor-id="reading-data-analysis">Reading data analysis</h2>
-<p><em>In progress</em></p>
-<p>An analysis of my own Goodreads library — several years of ratings, dates and page counts. Partly an excuse to get fluent in pandas on data I actually care about, partly curiosity about whether my reading has changed in ways I’d notice without measuring.</p>
-<p><a href="https://github.com/sahilmittal-policy/goodreads-reading-analysis">Repository</a></p>
-<hr>
-<p>More projects will appear here as coursework and independent work produce things worth showing.</p>
+<p>Data analysis and applied policy projects. Click a card for the full write-up.</p>
+<div id="listing-project-cards" class="quarto-listing quarto-listing-container-grid">
+<div class="list grid quarto-listing-cols-2">
+<div class="g-col-1" data-index="0" data-categories="aGVhbHRoJTIwdGVjaCUyQ3Byb2R1Y3QlMjBkZXNpZ24lMkNQeXRob24lMkNoYWNrYXRob24=" data-listing-date-sort="1789790400000" data-listing-file-modified-sort="1796585403111" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="5" data-listing-word-count-sort="842">
+<a href="./projects/mindtrace.html" class="quarto-grid-link no-external-icon">
+<div class="quarto-grid-item card h-100 card-left">
+<p class="card-img-top">
+<img loading="lazy" src="./images/mindtrace/social-card.png" class="thumbnail-image card-img" style="height: 220px;">
+</p>
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+MindTrace
+</h5>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('aGVhbHRoJTIwdGVjaA=='); return false;">health tech</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('cHJvZHVjdCUyMGRlc2lnbg=='); return false;">product design</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('UHl0aG9u'); return false;">Python</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('aGFja2F0aG9u'); return false;">hackathon</div>
+
+</div>
+<div class="card-text listing-description">
+<p>Top 6 of 75 teams at Buildathon 2026. A five-minute daily check-in for adults over 50 that builds a personal baseline before it says anything at all.</p>
+</div>
+</div>
+</div></a>
+</div>
+<div class="g-col-1" data-index="1" data-categories="dHJhbnNpdCUyMHBvbGljeSUyQ2VxdWl0eSUyQ2Nvc3QtYmVuZWZpdCUyMGFuYWx5c2lzJTJDUHl0aG9u" data-listing-date-sort="1763874000000" data-listing-file-modified-sort="1796585403111" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="5" data-listing-word-count-sort="828">
+<a href="./projects/mbta-equity-corridors.html" class="quarto-grid-link no-external-icon">
+<div class="quarto-grid-item card h-100 card-left">
+<p class="card-img-top">
+<img loading="lazy" src="./images/mbta/social-card.png" class="thumbnail-image card-img" style="height: 220px;">
+</p>
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+Fixing Boston’s Busiest Equity Corridors
+</h5>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('dHJhbnNpdCUyMHBvbGljeQ=='); return false;">transit policy</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('ZXF1aXR5'); return false;">equity</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('Y29zdC1iZW5lZml0JTIwYW5hbHlzaXM='); return false;">cost-benefit analysis</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('UHl0aG9u'); return false;">Python</div>
+
+</div>
+<div class="card-text listing-description">
+<p>Second place, MIT Policy Hackathon 2025. Ranked every MBTA bus route by transit dependence weighted by ridership, then built the cost-benefit case for a $6.5M bus-priority…</p>
+</div>
+</div>
+</div></a>
+</div>
+</div>
+<div class="listing-no-matching d-none">No matching items</div>
+</div>
+<section id="in-progress" class="level2">
+<h2 class="anchored" data-anchor-id="in-progress">In progress</h2>
+<p><strong>Segregation in Pittsburgh</strong> · <em>Co-project manager, SUDS × CMU Policy and Law Review</em> A Census tract-level dataset linking ACS demographics, mortgage lending and HOLC redlining maps to health and housing outcomes across Allegheny County, for a policy brief.</p>
+<p><strong>Forecasting Pittsburgh 311 requests</strong> · <em>Team lead, Heinz AI Club</em> Forecasting request volume and resolution times from the City of Pittsburgh’s 311 data.</p>
+<p><strong>U.S. public libraries, 2019–2024</strong> · <em>Data Visualization with Python</em> An exploratory analysis of the IMLS Public Libraries Survey.</p>
+
 
 
 </section>

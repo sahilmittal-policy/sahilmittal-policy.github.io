@@ -39,28 +39,14 @@
     "href": "projects.html",
     "title": "Projects",
     "section": "",
-    "text": "2nd place, MIT Policy Hackathon 2025\n\nEvery MBTA bus route, ranked by transit dependence weighted by ridership. The three highest-need corridors turned out to be among the slowest in the network. We modelled a $6.5M bus-priority package returning 1.23 million rider-hours a year, paying back in under two years — then rebuilt the whole analysis as a tested Python package after the original notebooks were lost.\nRead the full project →\nRepository · Policy memo · Deck"
+    "text": "Data analysis and applied policy projects. Click a card for the full write-up."
   },
   {
-    "objectID": "projects.html#fixing-bostons-busiest-equity-corridors",
-    "href": "projects.html#fixing-bostons-busiest-equity-corridors",
+    "objectID": "projects.html#in-progress",
+    "href": "projects.html#in-progress",
     "title": "Projects",
-    "section": "",
-    "text": "2nd place, MIT Policy Hackathon 2025\n\nEvery MBTA bus route, ranked by transit dependence weighted by ridership. The three highest-need corridors turned out to be among the slowest in the network. We modelled a $6.5M bus-priority package returning 1.23 million rider-hours a year, paying back in under two years — then rebuilt the whole analysis as a tested Python package after the original notebooks were lost.\nRead the full project →\nRepository · Policy memo · Deck"
-  },
-  {
-    "objectID": "projects.html#mindtrace",
-    "href": "projects.html#mindtrace",
-    "title": "Projects",
-    "section": "MindTrace",
-    "text": "MindTrace\nTop 6 of 75 teams, Buildathon 2026\n\nA five-minute daily cognitive check-in for adults over 50 that compares each person against their own established pattern rather than a population average. Built over a weekend as a working application — accounts, three games, trend dashboard, CSV export — on the Python standard library and vanilla JavaScript, with no framework and no build step. The interesting part was what we refused to do with the scores: no leaderboard, no practice-inflated baseline, no silently adjusting a bad day away.\nRead the full project →\nRepository · Deck"
-  },
-  {
-    "objectID": "projects.html#reading-data-analysis",
-    "href": "projects.html#reading-data-analysis",
-    "title": "Projects",
-    "section": "Reading data analysis",
-    "text": "Reading data analysis\nIn progress\nAn analysis of my own Goodreads library — several years of ratings, dates and page counts. Partly an excuse to get fluent in pandas on data I actually care about, partly curiosity about whether my reading has changed in ways I’d notice without measuring.\nRepository\n\nMore projects will appear here as coursework and independent work produce things worth showing."
+    "section": "In progress",
+    "text": "In progress\nSegregation in Pittsburgh · Co-project manager, SUDS × CMU Policy and Law Review A Census tract-level dataset linking ACS demographics, mortgage lending and HOLC redlining maps to health and housing outcomes across Allegheny County, for a policy brief.\nForecasting Pittsburgh 311 requests · Team lead, Heinz AI Club Forecasting request volume and resolution times from the City of Pittsburgh’s 311 data.\nU.S. public libraries, 2019–2024 · Data Visualization with Python An exploratory analysis of the IMLS Public Libraries Survey."
   },
   {
     "objectID": "projects/mbta-equity-corridors.html#the-problem",
