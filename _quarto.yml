@@ -6,17 +6,17 @@ website:
   title: "Sahil Mittal"
   description: "Labor economics and education policy"
   navbar:
-    right:
+      right:
       - href: index.qmd
         text: Home
-      - href: research.qmd
-        text: Research
       - href: projects.qmd
         text: Projects
+      - href: writing.qmd
+        text: Writing
+      - href: research.qmd
+        text: Research
       - text: CV
         href: files/sahil-mittal-cv.pdf
-      - icon: github
-        href: https://github.com/sahilmittal-policy
   page-footer:
     center: "Built with Quarto"
 
