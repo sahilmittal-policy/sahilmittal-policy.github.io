@@ -121,7 +121,7 @@ the MIT Policy Hackathon.
   </div>
 
   <div class="now-row">
-    <div class="now-verb">Under review</div>
+    <div class="now-verb">Forthcoming</div>
     <div class="now-body">
       <div class="now-what"><a href="/writing.html">Entity attribution in election contributions</a> <span class="now-where">&middot; The Heinz Journal</span></div>
       <div class="now-detail">A proposed amendment to 52 U.S.C. &sect; 30122 on contributions routed through shell companies.</div>
