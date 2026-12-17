@@ -1,6 +1,6 @@
 ---
 pagetitle: "Sahil Mittal"
-description-meta: "Sahil Mittal — policy analysis and data for local government, education and transit, at Carnegie Mellon's Heinz College."
+description-meta: "Sahil Mittal — technology policy, AI governance and data analysis for public institutions, at Carnegie Mellon's Heinz College."
 page-layout: full
 toc: false
 ---
@@ -15,23 +15,24 @@ toc: false
 
 # Sahil Mittal {.hero-name}
 
-[Policy analysis and data on labor, education, transit and local government]{.hero-tagline}
+[Technology policy, AI governance and data for public institutions]{.hero-tagline}
 
-I'm a first-year MS in Public Policy and Management (Data Analytics) student at
-Carnegie Mellon University's Heinz College. I use data to understand how public
-institutions work, from library funding and bus networks to local newsrooms,
-and I write policy memos for the people who make the decisions.
+I am a first-year MS in Public Policy and Management (Data Analytics) student at
+Carnegie Mellon University's Heinz College. I work on how public institutions
+adopt, oversee and answer for technology: the AI tools school districts buy,
+the platforms that carry public speech, and the data centers that compete with
+households for water and power.
 
 Before Heinz, I spent nearly four years at Plaksha University in India. I built
-its Office of Corporate Partnerships and Careers from scratch, taking 700+
-students through a first placement cycle with 100% student outcomes. I then
-moved to the Vice Chancellor's office to work on institutional strategy,
-financial modeling and applied governance projects with Invest Punjab, while
-teaching as a Teaching Fellow.
+its Office of Corporate Partnerships and Careers, taking 700+ students through
+the placement cycle with 100% student outcomes. I then moved to the Vice
+Chancellor's office to work on institutional strategy, financial modeling and
+applied governance projects with Invest Punjab, while teaching entrepreneurship
+and design courses as a Teaching Fellow.
 
-I trained as an electrical engineer at NIT Trichy, with a minor in physics, and
-then spent a year in the liberal arts as a Young India Fellow at Ashoka
-University.
+I hold a BTech in Electrical and Electronics Engineering from NIT Trichy, with a
+minor in physics, and studied the liberal arts at Ashoka University as a Young
+India Fellow.
 
 ```{=html}
 <div class="hero-links">
@@ -46,20 +47,20 @@ University.
 
 :::
 
-## Selected work {.section-heading}
+## Highlighted projects {.section-heading}
 
 ::: {.now-grid}
 
 ::: {.now-card}
-[Data analysis]{.now-tag}
+[Policy memo]{.now-tag}
 
-#### U.S. public libraries after COVID-19
+#### AI data centers in Medellín
 
-Six years of national survey data on 9,000+ library systems. Visits are still
-28% below pre-pandemic levels, digital borrowing has doubled, and funding
-depends more on the state than on whether a library is urban or rural.
+AI data centers are arriving in Medellín's metropolitan area as El Niño strains
+the water and hydropower that households depend on. A regional framework for
+disclosure, siting, drought response and benefit-sharing.
 
-[See the project →](/projects/public-libraries.html)
+[Read the memo →](/writing.html)
 :::
 
 ::: {.now-card}
@@ -90,56 +91,63 @@ the MIT Policy Hackathon.
 
 [All projects →](/projects.html){.more-link} [All writing →](/writing.html){.more-link}
 
-## Right now {.section-heading}
+## Currently working on {.section-heading}
 
 ```{=html}
 <div class="now-updated">Updated December 2026</div>
 <div class="now-list">
 
   <div class="now-row">
-    <div class="now-verb">Leading</div>
+    <div class="now-verb">Researching</div>
     <div class="now-body">
-      <div class="now-what">Forecasting Pittsburgh 311 requests <span class="now-where">&middot; Heinz AI Club</span></div>
-      <div class="now-detail">Forecasting request volume and resolution times from the City of Pittsburgh&rsquo;s 311 data.</div>
+      <div class="now-what">Containing, controlling and defending against AI</div>
+      <div class="now-detail">Who should answer when frontier AI systems are used in cyberattacks: the technical safeguards companies should be expected to take, the accountability they should face when those fail, and how to respond when attacks run on open-weight models that are hard to trace.</div>
+    </div>
+    <div class="now-place">
+      <div class="now-where">Physical &amp; Technical Systems II</div>
+      <div class="now-where-sub">Heinz &times; EPP project course, Spring 2027</div>
     </div>
   </div>
 
   <div class="now-row">
-    <div class="now-verb">Managing</div>
+    <div class="now-verb">Leading</div>
     <div class="now-body">
-      <div class="now-what">Segregation in Pittsburgh <span class="now-where">&middot; SUDS &times; CMU Policy and Law Review</span></div>
-      <div class="now-detail">Co-project manager, linking lending, health and housing data across Allegheny County for a policy brief.</div>
+      <div class="now-what">Forecasting Pittsburgh 311 requests</div>
+      <div class="now-detail">Forecasting request volume and resolution times from the City of Pittsburgh&rsquo;s 311 data.</div>
+    </div>
+    <div class="now-place">
+      <div class="now-where">Heinz AI Club</div>
+      <div class="now-where-sub">Team lead</div>
     </div>
   </div>
 
   <div class="now-row">
     <div class="now-verb">Editing</div>
     <div class="now-body">
-      <div class="now-what">Head Editor <span class="now-where">&middot; The Heinz Journal</span></div>
+      <div class="now-what">Head Editor</div>
       <div class="now-detail">Leading a team of three editors who take policy memos through review, revision and publication.</div>
     </div>
-  </div>
-
-  <div class="now-row">
-    <div class="now-verb">Forthcoming</div>
-    <div class="now-body">
-      <div class="now-what"><a href="/writing.html">Entity attribution in election contributions</a> <span class="now-where">&middot; The Heinz Journal</span></div>
-      <div class="now-detail">A proposed amendment to 52 U.S.C. &sect; 30122 on contributions routed through shell companies.</div>
+    <div class="now-place">
+      <div class="now-where">The Heinz Journal</div>
     </div>
   </div>
 
   <div class="now-row">
     <div class="now-verb">Representing</div>
     <div class="now-body">
-      <div class="now-what">Cohort representative <span class="now-where">&middot; MSPPM-Data Analytics, Heinz College</span></div>
+      <div class="now-what">Cohort representative</div>
       <div class="now-detail">Elected to represent the cohort to the program and the college.</div>
+    </div>
+    <div class="now-place">
+      <div class="now-where">MSPPM-Data Analytics</div>
+      <div class="now-where-sub">Heinz College</div>
     </div>
   </div>
 
 </div>
 ```
 
-## Where I've been {.section-heading}
+## Education and experience {.section-heading}
 
 ```{=html}
 <div class="logo-grid">
@@ -177,20 +185,13 @@ the MIT Policy Hackathon.
 
 ## Teaching {.section-heading}
 
-::: {.prose}
-My interest in education policy started in the classroom. Teaching showed me
-how much education shapes social mobility, and how much of that potential is
-limited by conditions no individual controls. I moved toward policy to work on
-those conditions directly.
-:::
-
 ```{=html}
 <div class="course-list">
 
   <div class="course">
     <div class="course-head">
       <span class="course-title">Social Ventures &amp; Technology Disruptions</span>
-      <span class="course-when">Plaksha &middot; 2023</span>
+      <span class="course-when">Plaksha &middot; 2026</span>
     </div>
     <div class="course-prof">Prof. Seema Bansal &middot; Punjab Development Commission</div>
     <div class="course-note">Teaching assistant for an undergraduate cohort of 60. Supported discussions on technology and social impact, mentored student teams through project development, and gave feedback on assignments and presentations.</div>
@@ -199,10 +200,10 @@ those conditions directly.
   <div class="course">
     <div class="course-head">
       <span class="course-title">Entrepreneurial Challenge Lab</span>
-      <span class="course-when">Plaksha &middot; 2023</span>
+      <span class="course-when">Plaksha &middot; 2023&ndash;25</span>
     </div>
     <div class="course-prof">Prof. Mark Searle &middot; UC Berkeley</div>
-    <div class="course-note">Teaching assistant across two postgraduate and one undergraduate cohort, running lectures and team presentations. Thirty teams pitched startups on the final day.</div>
+    <div class="course-note">Teaching assistant across two postgraduate cohorts and one undergraduate cohort, running lectures and team presentations. Thirty teams pitched startups on the final day.</div>
   </div>
 
   <div class="course">
@@ -236,13 +237,17 @@ those conditions directly.
 :::
 
 ::: {.split-text}
-The analytical side of a policy degree tells you what a policy does. The BRIDGE
-Program is about the harder work of getting people with real disagreements into
-a room and keeping the conversation productive, through workshops in dialogue
+I was selected for the inaugural cohort of the BRIDGE Program, an eight-month
+fellowship run by Carnegie Mellon University's Heinz College and the University
+of Pittsburgh's School of Public and International Affairs.
+
+The analytical side of a policy degree shows what a policy does. BRIDGE focuses
+on the harder work of bringing people with real disagreements into the same room
+and keeping the conversation productive, through workshops in dialogue
 facilitation, mediation and conflict management.
 
-That skill feels increasingly central to whether evidence-based policy actually
-gets adopted, and it is the part of policy work I most want to get better at.
+That skill is increasingly central to whether evidence-based policy is actually
+adopted, and it is the part of policy work I most want to strengthen.
 :::
 
 :::
@@ -281,5 +286,7 @@ I read a lot and love talking about it with anyone who will listen, usually
 from a table at one of Pittsburgh's public libraries. That habit is also how I
 ended up [analyzing six years of U.S. library data](/projects/public-libraries.html).
 
-Currently reading: Unlikely Adventures of Shergill Sisters by Balli Kaur Jaswal.
+Currently reading: *How Not to Be Wrong: The Power of Mathematical Thinking* by
+Jordan Ellenberg, and *Parting Gifts of Empire: Palestine and India at the Dawn
+of Decolonization* by Esmat Elhalaby.
 :::

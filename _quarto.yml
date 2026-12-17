@@ -4,7 +4,7 @@ project:
 
 website:
   title: "Sahil Mittal"
-  description: "Labor economics and education policy"
+  description: "Technology policy, AI governance and data for public institutions"
   navbar:
       right:
       - href: index.qmd

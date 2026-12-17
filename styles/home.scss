@@ -482,8 +482,8 @@ main#quarto-document-content a:not(.hero-links a):not(.btn-project) {
 
 .now-row {
   display: grid;
-  grid-template-columns: 130px 1fr;
-  gap: 1.2rem;
+  grid-template-columns: 120px 1fr 220px;
+  gap: 1.4rem;
   padding: 0.95rem 0;
   border-bottom: 1px solid $rule;
 }
@@ -520,9 +520,22 @@ main#quarto-document-content a:not(.hero-links a):not(.btn-project) {
   }
 }
 
+.now-place {
+  padding-top: 0.1rem;
+}
+
 .now-where {
-  font-weight: 400 !important;
+  font-size: 0.86rem;
+  font-weight: 500 !important;
+  color: $ink;
+  line-height: 1.4;
+}
+
+.now-where-sub {
+  font-size: 0.78rem;
   color: $muted;
+  line-height: 1.4;
+  margin-top: 0.15rem;
 }
 
 .now-detail {
@@ -532,9 +545,13 @@ main#quarto-document-content a:not(.hero-links a):not(.btn-project) {
   margin-top: 0.2rem;
 }
 
-@media (max-width: 600px) {
+@media (max-width: 760px) {
   .now-row {
     grid-template-columns: 1fr;
     gap: 0.25rem;
+  }
+
+  .now-place {
+    order: -1;
   }
 }
